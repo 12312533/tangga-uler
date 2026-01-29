@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ular Tangga Cinta Multiplayer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>💞 Ular Tangga Cinta 💞</h1>
+        
+        <div class="share-container">
+            <p style="font-size: 11px; margin: 0 0 5px 0; font-weight: bold;">Klik kotak di bawah untuk salin link pasangan:</p>
+            <input type="text" id="share-url" readonly onclick="copyLink()">
+        </div>
+
+        <h2 id="turn-info">Menghubungkan...</h2>
+    </div>
+
+    <div id="board">
+        <div id="p1" class="player"></div>
+        <div id="p2" class="player"></div>
+    </div>
+
+    <div style="text-align: center;">
+        <div id="dice">🎲</div>
+        <button id="roll-btn" disabled>Kocok Dadu</button>
+        <p id="player-status" style="font-size: 13px; color: #666;"></p>
+    </div>
+
+    <div id="modal" class="modal-overlay">
+        <div class="modal-content">
+            <h3 style="color: var(--primary); margin-top: 0;">Deep Talk ❤️</h3>
+            <p id="question-text" style="line-height: 1.6;"></p>
+            <button onclick="closeModal()" style="padding: 10px 20px; font-size: 14px;">Selesai Jawab</button>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
